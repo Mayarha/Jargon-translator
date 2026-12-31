@@ -14,9 +14,11 @@ This project demonstrates direct programmatic control over LLM behavior—includ
 ## Project Structure
 
 ```text
-jargon-translator/
+Technical-Jargon-Translator/
 ├── .env                # Local environment variables (not tracked by Git)
 ├── .gitignore          # Excludes .env, virtual environments, and cache files
+├── README.md           # Project documentation and setup guide
+├── Results.JPG         # Screenshot of the running Streamlit interface
 ├── requirements.txt    # Project dependencies
 ├── translator.py       # Backend: OpenAI SDK client configured for Groq
 └── app.py              # Frontend: Streamlit UI and user controls
