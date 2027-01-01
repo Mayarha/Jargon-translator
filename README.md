@@ -5,7 +5,7 @@ An interactive Python web application built with **Streamlit** and the **OpenAI 
 This project demonstrates direct programmatic control over LLM behavior—including custom system prompts, token limits (`max_tokens`), and side-by-side output comparisons across different `temperature` settings.
 
 # Project URL
-https://github.com/Mayarha/Jargon-translator
+https://roadmap.sh/projects/openai-api-python
 
 ## Features
 
